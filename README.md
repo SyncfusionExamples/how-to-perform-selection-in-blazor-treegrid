@@ -4,10 +4,6 @@
 
 This sample demonstrates selection features available in the Syncfusion [Blazor TreeGrid](https://www.syncfusion.com/blazor-components/blazor-tree-grid) component. The implementation shows how to configure row selection and cell selection, work with different selection modes and selection types, perform checkbox selection, enable toggle selection behavior, and use TreeGrid selection APIs. This sample serves as a practical reference for developers who need to manage record selection workflows in hierarchical datasets displayed within a TreeGrid.
 
-**Documentation**: https://blazor.syncfusion.com/documentation/treegrid/selection/
-
-**Online examples**: https://blazor.syncfusion.com/demos/tree-grid/selection?theme=bootstrap4
-
 ## Key Features
 
 - Demonstrates row selection within the TreeGrid component.
